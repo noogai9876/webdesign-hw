@@ -58,23 +58,34 @@ a {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding-top: 5px;
 }
 
 .head-title {
     color: #fff;
     margin: 0;
     padding-left: 35px;
+}
+
+.head-nav {
+    display: flex;
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    text-decoration: none;
+    list-style: none;
+}
+
+.head-nav li {
+    margin-left: 35px;
     transition: 0.3s;
 }
 
-.head-title:hover {
-    transform: translate(10px, 0px);
+.head-nav li:hover {
+    transform: translate(0px, -5px);
 }
 
-.head-credit {
-    color: #333;
-    margin: 0;
+.head-nav a {
+    color: #fff;
 }
 
 .webpage {
