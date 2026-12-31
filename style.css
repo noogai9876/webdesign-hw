@@ -88,6 +88,21 @@ a {
     color: #fff;
 }
 
+.webpage-footer {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 50px;
+    background-color: #333;
+    border-radius: 8px;
+}
+
+.foot-label {
+    color: white;
+    text-align: center;
+    font-weight: bold;
+    font-size: 18px;
+}
+
 .webpage {
     max-width: 1200px;
     margin: 0 auto;
@@ -95,12 +110,12 @@ a {
     flex-wrap: wrap;
 }
 
-.page-main {
+.page-menus {
     display: flex;
     justify-content: space-evenly;
 }
 
-.page-sub {
+.page-h {
     background-color: aliceblue;
     padding: 25px;
     border-radius: 8px;
@@ -108,6 +123,12 @@ a {
     height: 500px;
     display: flex;
     align-items: center;
+}
+
+.index-heading {
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-transform: uppercase;
 }
 
 .card {
@@ -129,7 +150,7 @@ a {
     transform: translate(-5px, -5px);
 }
 
-.card-sub {
+.card-h {
     display: flex;
 }
 
@@ -141,32 +162,17 @@ a {
     border-radius: 8px;
 }
 
-.subImg {
+.hImg {
     object-fit: cover;
     object-position: center;
 }
 
-.subText {
+.hText {
     width: 75%;
     margin-left: 25px;
 }
 
-.subDesc {
+.hDesc {
     font-size: 1.2rem;
     font-weight: 200;
-}
-
-.webpage-footer {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 50px;
-    background-color: #333;
-    border-radius: 8px;
-}
-
-.foot-label {
-    color: white;
-    text-align: center;
-    font-weight: bold;
-    font-size: 18px;
 }
